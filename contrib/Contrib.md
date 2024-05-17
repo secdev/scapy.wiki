@@ -13,7 +13,7 @@ How to contribute
 
 ### Other
 
--   Send it to the mailing-list
+-   Send it to the mailing-list (what is the mailing list email address?)
 -   Add it somewhere on this wiki page
 
 ### Contributions
